@@ -1,0 +1,10 @@
+{
+  "name": "gobble-run",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "An original turkey escape runner with Canvas art and synthesized WebAudio",
+  "engines": { "node": ">=22.18.0" },
+  "scripts": { "start": "node serve.ts", "test": "node tests/test.mjs", "dossier": "node main.ts" },
+  "license": "MIT"
+}
